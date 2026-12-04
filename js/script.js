@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
 /* =========================================
    3. TYPEWRITER EFFECT
    ========================================= */
-const typeWords = ["sistem kendali.", "IoT.", "Edge AI.", "robotika."];
+const typeWords = ["control systems.", "IoT.", "Edge AI.", ML/DL.", "robotics."]; 
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
